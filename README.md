@@ -1,10 +1,16 @@
 # PythonTest
 
-Proyecto de prueba en Python.
+Python test project with simple, commented examples of core concepts and idioms.
 
-## Configuración (Windows PowerShell)
+## Setup (Windows PowerShell)
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
+```
+
+## Run the examples
+
+```powershell
+python examples.py
 ```

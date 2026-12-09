@@ -1,4 +1,4 @@
-# Entornos virtuales
+# Virtual environments
 .venv/
 venv/
 
@@ -9,14 +9,14 @@ __pycache__/
 build/
 dist/
 
-# Tests y herramientas
+# Tests and tooling
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
 htmlcov/
 
-# Secretos y configuración local
+# Secrets and local configuration
 .env
 .env.*
 !.env.example
